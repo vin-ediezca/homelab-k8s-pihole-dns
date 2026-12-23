@@ -113,7 +113,7 @@ pi-hole/
 | Component | Helm Chart | App Version |
 | --------- | ---------- | ----------- |
 | Pi-hole (mojo2600/pihole) | 2.37.0 | Pi-hole v6 (`pihole/pihole`, chart appVersion) |
-| MetalLB | 0.15.x | — |
+| MetalLB | 0.16.x | — |
 | Tailscale Operator | 1.98.4 | v1.98.4 (shared with the observability stack) |
 
 > Check the live versions any time with `helm list -A`.
